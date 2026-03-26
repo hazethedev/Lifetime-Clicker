@@ -1,0 +1,7365 @@
+fileFormatVersion: 2
+guid: a28f4c54fecf6df42a41140ca4cc3e00
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4733497599528331649
+    second: Atlas_General_2_348
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 2
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atlas_General_2_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 3849
+        width: 190
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24b7e057cb137b270800000000000000
+      internalID: 8266130326549330754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_1
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3864
+        width: 190
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ee2508ce3695eb0800000000000000
+      internalID: -4730640066159645115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_2
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 3808
+        width: 513
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ede5d51aa3b1ff100800000000000000
+      internalID: 143863651728449246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_3
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 3808
+        width: 513
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c733fa35c828e5a80800000000000000
+      internalID: -8476193909453671556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_4
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 3808
+        width: 513
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3699db48457a8b4a0800000000000000
+      internalID: -6577323274328499869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_5
+      rect:
+        serializedVersion: 2
+        x: 2218
+        y: 3808
+        width: 513
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f01ff3faa699a9920800000000000000
+      internalID: 2997877185454272783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_6
+      rect:
+        serializedVersion: 2
+        x: 2750
+        y: 3808
+        width: 513
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a07b2530c51434310800000000000000
+      internalID: 1388024973608793866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_7
+      rect:
+        serializedVersion: 2
+        x: 3334
+        y: 3807
+        width: 175
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d11af29c9bdc210800000000000000
+      internalID: 1354943336647040385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_8
+      rect:
+        serializedVersion: 2
+        x: 3558
+        y: 3807
+        width: 176
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3372645e681727200800000000000000
+      internalID: 176328159607007027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_9
+      rect:
+        serializedVersion: 2
+        x: 3786
+        y: 3807
+        width: 176
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d51990a5e5f870b0800000000000000
+      internalID: -5730560159238253104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_10
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 3641
+        width: 191
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 210ab1bb3deddddf0800000000000000
+      internalID: -153721811302113262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_11
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3649
+        width: 190
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40f2416a53b884c60800000000000000
+      internalID: 7802639416955252484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_13
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 3619
+        width: 103
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 463bdf8f1705aad80800000000000000
+      internalID: -8238684117881998492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_14
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 3619
+        width: 111
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5d49e76c92e23e70800000000000000
+      internalID: 9093579759000571229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_15
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 3619
+        width: 142
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2dc837e52f654b80800000000000000
+      internalID: -8411194520460800723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_16
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 3619
+        width: 111
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8b2cbc04dce1570800000000000000
+      internalID: 8439408429919025369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_17
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 3619
+        width: 102
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c44c1d29efe4994b0800000000000000
+      internalID: -5433224620153912244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_23
+      rect:
+        serializedVersion: 2
+        x: 2798
+        y: 3736
+        width: 513
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feb3e0a3899a27990800000000000000
+      internalID: -7389657567287428113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_24
+      rect:
+        serializedVersion: 2
+        x: 3340
+        y: 3729
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0246ea30a13ee1df0800000000000000
+      internalID: -207478831942048736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_25
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 3743
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 522fa21cf93abf040800000000000000
+      internalID: 4682516144117707301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_26
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 3739
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a0251ed92b0279f0800000000000000
+      internalID: -472302736472989528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_27
+      rect:
+        serializedVersion: 2
+        x: 3564
+        y: 3728
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2653ac073708e1120800000000000000
+      internalID: 2386486085854836066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_28
+      rect:
+        serializedVersion: 2
+        x: 3595
+        y: 3743
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8de792e31bc75a0800000000000000
+      internalID: -6522143279797053192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_29
+      rect:
+        serializedVersion: 2
+        x: 3624
+        y: 3739
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0ea5b1cf538ec80800000000000000
+      internalID: -8293319356895797003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_30
+      rect:
+        serializedVersion: 2
+        x: 3794
+        y: 3729
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7d3a7aa1ccd08460800000000000000
+      internalID: 7242030925158694266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_31
+      rect:
+        serializedVersion: 2
+        x: 3825
+        y: 3743
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fdec466b86237aa0800000000000000
+      internalID: -6164541084781449735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_32
+      rect:
+        serializedVersion: 2
+        x: 3854
+        y: 3739
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 332160a60d0d70220800000000000000
+      internalID: 2452158115677082163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_37
+      rect:
+        serializedVersion: 2
+        x: 3331
+        y: 3471
+        width: 178
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f12a10629f315b070800000000000000
+      internalID: 8121419463837983263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_38
+      rect:
+        serializedVersion: 2
+        x: 3415
+        y: 3719
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6221bd7f762ecff0800000000000000
+      internalID: -14031419824070038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_39
+      rect:
+        serializedVersion: 2
+        x: 3558
+        y: 3471
+        width: 176
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2c451f7db4dab940800000000000000
+      internalID: 5312792620782930987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_40
+      rect:
+        serializedVersion: 2
+        x: 3638
+        y: 3719
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0be39b0757fe86df0800000000000000
+      internalID: -186636096854475088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_41
+      rect:
+        serializedVersion: 2
+        x: 3786
+        y: 3471
+        width: 176
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c5cb4b35540c1ab0800000000000000
+      internalID: -5036145519193504313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_42
+      rect:
+        serializedVersion: 2
+        x: 3867
+        y: 3719
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ca675c4a3c590590800000000000000
+      internalID: -7707527881809237304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_43
+      rect:
+        serializedVersion: 2
+        x: 2798
+        y: 3651
+        width: 513
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 918fc6d14fbd40de0800000000000000
+      internalID: -1367726545301604327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_44
+      rect:
+        serializedVersion: 2
+        x: 3557
+        y: 3700
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b82f638af8514030800000000000000
+      internalID: 3477158220276902066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_54
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 3516
+        width: 741
+        height: 227
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8838937642eb8a010800000000000000
+      internalID: 1200418364254159752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_55
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 3516
+        width: 75
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb89311466a78770800000000000000
+      internalID: 8613035761085287386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_56
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 3516
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c702fcc87f8fbe0800000000000000
+      internalID: -1443131496429749115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_57
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 3517
+        width: 87
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f093bcf407b117060800000000000000
+      internalID: 6949365869198391567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_58
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 3517
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c8d06f08eb25a00800000000000000
+      internalID: 743866349562727575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_59
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 3517
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2fd2eacacb036c0800000000000000
+      internalID: -4165622205475065118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_60
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 3517
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 729706035b1c74aa0800000000000000
+      internalID: -6176755379970475737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_61
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 3517
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2330d6e349d28360800000000000000
+      internalID: 7170532442385691437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_62
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 3517
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5ccc10b6c5381ed0800000000000000
+      internalID: -2443143670374020005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_63
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 3516
+        width: 74
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d2ddf924e7852010800000000000000
+      internalID: 1163485492771934937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_64
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 3516
+        width: 26
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033c87ece7a7b0e40800000000000000
+      internalID: 5623723244750684976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_71
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 3498
+        width: 661
+        height: 289
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d6968eea5453b00800000000000000
+      internalID: 807628325708721447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_72
+      rect:
+        serializedVersion: 2
+        x: 2798
+        y: 3566
+        width: 513
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a97c99de7175d760800000000000000
+      internalID: 7482011145576675747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_73
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 3220
+        width: 260
+        height: 275
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1c0fcd61b0fcd0d0800000000000000
+      internalID: -3396575374102033381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_74
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 3220
+        width: 259
+        height: 275
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 758254d95739c6760800000000000000
+      internalID: 7452493616750340183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_75
+      rect:
+        serializedVersion: 2
+        x: 2798
+        y: 3481
+        width: 513
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4250fcba329c0440800000000000000
+      internalID: 4903454875275252303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_76
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 3251
+        width: 645
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 167566f5b26ac0040800000000000000
+      internalID: 4615246423362262881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_77
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 3251
+        width: 645
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c2cb0d4df3d4d00800000000000000
+      internalID: 958492478967393333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_78
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 3323
+        width: 728
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b805031afbb7410800000000000000
+      internalID: 1475984001915194248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_79
+      rect:
+        serializedVersion: 2
+        x: 2709
+        y: 3326
+        width: 727
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef97bdb85f0451c0800000000000000
+      internalID: -4515967652531298321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_80
+      rect:
+        serializedVersion: 2
+        x: 3655
+        y: 3357
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 232c0714a9b904d30800000000000000
+      internalID: 4413698721648263730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_81
+      rect:
+        serializedVersion: 2
+        x: 3686
+        y: 3371
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e2176fc0d5c32a0800000000000000
+      internalID: -6756423030706983394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_82
+      rect:
+        serializedVersion: 2
+        x: 3715
+        y: 3367
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b7ddca25b0a9e7c0800000000000000
+      internalID: -4041522490620651597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_83
+      rect:
+        serializedVersion: 2
+        x: 3888
+        y: 3291
+        width: 182
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2df157ca729598000800000000000000
+      internalID: 38660098741313490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_84
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 3055
+        width: 519
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a319053373a0930800000000000000
+      internalID: 4110158303463553551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_85
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 3055
+        width: 520
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07b9f0860d97f2970800000000000000
+      internalID: 8732332138500692848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_86
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 3139
+        width: 165
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d2696f59ed989e0800000000000000
+      internalID: -1618517855394452099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_87
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 3213
+        width: 728
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d14636974be024dc0800000000000000
+      internalID: -3656343779177962467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_88
+      rect:
+        serializedVersion: 2
+        x: 2708
+        y: 3213
+        width: 728
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a5d6f73d5c6e5b20800000000000000
+      internalID: 3125054339068384674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_89
+      rect:
+        serializedVersion: 2
+        x: 3435
+        y: 3088
+        width: 185
+        height: 273
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b4e0bc8ffbd4ef90800000000000000
+      internalID: -6925168436365433679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_90
+      rect:
+        serializedVersion: 2
+        x: 3643
+        y: 3088
+        width: 185
+        height: 274
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fe9421c15dd98770800000000000000
+      internalID: 8613659105525276407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_91
+      rect:
+        serializedVersion: 2
+        x: 3894
+        y: 3082
+        width: 170
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34386b3ae48c2d9f0800000000000000
+      internalID: -445073173076606141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_92
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 2999
+        width: 204
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e78411f40b7a1ef0800000000000000
+      internalID: -136661577526638620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_93
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2984
+        width: 204
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1eca11b866539120800000000000000
+      internalID: 2419372432475999772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_94
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 3015
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09dfc3bf9e962a5b0800000000000000
+      internalID: -5358604152954094192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_95
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 3015
+        width: 56
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23d1946ef0d542eb0800000000000000
+      internalID: -4745565784472216270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_96
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 3015
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb3fc31952d289520800000000000000
+      internalID: 2708964815237084092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_97
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 3015
+        width: 84
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a89c8697ca5f6e0800000000000000
+      internalID: -1804346438242956675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_98
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 3015
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea6243d724ecc6d00800000000000000
+      internalID: 967374804941547182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_99
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 3014
+        width: 83
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f74a8c8498d1c1100800000000000000
+      internalID: 79971368854660223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_100
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 3015
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ccb35037ea5b40a0800000000000000
+      internalID: -6896318455393043260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_101
+      rect:
+        serializedVersion: 2
+        x: 2453
+        y: 3015
+        width: 80
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b7d06681fa02f060800000000000000
+      internalID: 6985658004462950328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_102
+      rect:
+        serializedVersion: 2
+        x: 2564
+        y: 3015
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4722877c831104450800000000000000
+      internalID: 6070871233257808500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_103
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 3015
+        width: 78
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dec149f8483f87380800000000000000
+      internalID: -8973154506865632019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_104
+      rect:
+        serializedVersion: 2
+        x: 2745
+        y: 3016
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd38e7f335b2ff00800000000000000
+      internalID: 1149180089740049914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_105
+      rect:
+        serializedVersion: 2
+        x: 2818
+        y: 3016
+        width: 76
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10683a16ec26e6a0800000000000000
+      internalID: -6420394851976060898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_106
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 3016
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4819900a0872da80800000000000000
+      internalID: -8443554367011219377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_107
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 3017
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e80acfe21f472b90800000000000000
+      internalID: -7266752530988005146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_108
+      rect:
+        serializedVersion: 2
+        x: 3090
+        y: 3016
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f6a1e6b99539a480800000000000000
+      internalID: -8887513455324453132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_109
+      rect:
+        serializedVersion: 2
+        x: 3165
+        y: 3015
+        width: 79
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a67154f5a52a5820800000000000000
+      internalID: 2907677904119887528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_110
+      rect:
+        serializedVersion: 2
+        x: 3285
+        y: 3016
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d06d030b3859c12b0800000000000000
+      internalID: -5612446642781235699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_111
+      rect:
+        serializedVersion: 2
+        x: 3359
+        y: 3016
+        width: 76
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dce19e677daac570800000000000000
+      internalID: 8487787176200891600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_112
+      rect:
+        serializedVersion: 2
+        x: 3546
+        y: 2955
+        width: 500
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9a7e6d0a4a25c9d0800000000000000
+      internalID: -2754749099525899620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_113
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 2844
+        width: 513
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 075f16698848f2a10800000000000000
+      internalID: 1886872491064948080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_114
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 2844
+        width: 513
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f750d1fa3a2901a0800000000000000
+      internalID: -6842891726159325191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_115
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 2789
+        width: 198
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75acdc4068488b6c0800000000000000
+      internalID: -4127403347343979945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_116
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 2789
+        width: 198
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79cbfd180d66c07a0800000000000000
+      internalID: -6409635123936904041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_117
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 2886
+        width: 55
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22a29cc737266c1d0800000000000000
+      internalID: -3330866626239583710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_118
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 2885
+        width: 84
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 544031e9f4a715e40800000000000000
+      internalID: 5643426290444993605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_119
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 2884
+        width: 83
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93e6b1fb81b57430800000000000000
+      internalID: 3780122676861264796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_120
+      rect:
+        serializedVersion: 2
+        x: 2453
+        y: 2886
+        width: 80
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03ad541df907af230800000000000000
+      internalID: 3673372277787187760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_121
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 2885
+        width: 74
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b53ecc825f9bb4ba0800000000000000
+      internalID: -6103580407367933093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_122
+      rect:
+        serializedVersion: 2
+        x: 2818
+        y: 2886
+        width: 78
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f973bdb438ce8d560800000000000000
+      internalID: 7338875641457751967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_123
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 2887
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7a06cd2d2ee0dd30800000000000000
+      internalID: 4454321909278313082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_124
+      rect:
+        serializedVersion: 2
+        x: 3165
+        y: 2884
+        width: 79
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af2e103930dc410a0800000000000000
+      internalID: -6911674112871898374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_125
+      rect:
+        serializedVersion: 2
+        x: 3270
+        y: 2918
+        width: 65
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9743cfede610dfa0800000000000000
+      internalID: -5778093110730733665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_126
+      rect:
+        serializedVersion: 2
+        x: 3359
+        y: 2884
+        width: 76
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24770481aa2f41ce0800000000000000
+      internalID: -1435255568859105470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_127
+      rect:
+        serializedVersion: 2
+        x: 3535
+        y: 2838
+        width: 517
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8446ee8e138d4ef0800000000000000
+      internalID: -122297447599422322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_128
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 2633
+        width: 513
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811759a2d878037b0800000000000000
+      internalID: -5246544525512052456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_129
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 2633
+        width: 513
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac26f0f8f6b04d70800000000000000
+      internalID: 9025414833561283745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_130
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 2775
+        width: 33
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc0fd9ec78a23e3a0800000000000000
+      internalID: -6637414663038570292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_131
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 2772
+        width: 70
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16980af5002f30840800000000000000
+      internalID: 5189257279079221601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_132
+      rect:
+        serializedVersion: 2
+        x: 2366
+        y: 2772
+        width: 58
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e971426daa919a40800000000000000
+      internalID: 5373245899898190309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_133
+      rect:
+        serializedVersion: 2
+        x: 3261
+        y: 2777
+        width: 81
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f613548a88c5440800000000000000
+      internalID: 4925962348733230932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_134
+      rect:
+        serializedVersion: 2
+        x: 3367
+        y: 2719
+        width: 166
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6514e8b073d4ced0800000000000000
+      internalID: -2394556620762507926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_135
+      rect:
+        serializedVersion: 2
+        x: 3546
+        y: 2731
+        width: 499
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 042aecf2fda1bc650800000000000000
+      internalID: 6254122053416165952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_136
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 2494
+        width: 378
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee0edc5a38ae1310800000000000000
+      internalID: 1377723504641576678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_137
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 2494
+        width: 378
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 757860f5b0d940ae0800000000000000
+      internalID: -1583968496763107497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_138
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 2544
+        width: 197
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 900fd586a8b840c30800000000000000
+      internalID: 4324734968755253257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_139
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 2544
+        width: 197
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd17e9bf977651d90800000000000000
+      internalID: -7127677061633773089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_140
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 2601
+        width: 119
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20b50b308683aed50800000000000000
+      internalID: 6767283409467235074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_141
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 2601
+        width: 119
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10653135d392428c0800000000000000
+      internalID: -4025046823598860799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_142
+      rect:
+        serializedVersion: 2
+        x: 2213
+        y: 2601
+        width: 136
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae5462ad3b7ad670800000000000000
+      internalID: 8564293146046127788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_143
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 2601
+        width: 134
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7987a562e9fa960b0800000000000000
+      internalID: -5734859556696459113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_144
+      rect:
+        serializedVersion: 2
+        x: 2515
+        y: 2601
+        width: 132
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab9bbbafda3ae9110800000000000000
+      internalID: 1269632112596335034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_145
+      rect:
+        serializedVersion: 2
+        x: 2679
+        y: 2601
+        width: 104
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d19423b756ab8bf0800000000000000
+      internalID: -320980052828974640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_146
+      rect:
+        serializedVersion: 2
+        x: 2820
+        y: 2601
+        width: 122
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b76f9afc54af7970800000000000000
+      internalID: 8754896919880230833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_147
+      rect:
+        serializedVersion: 2
+        x: 2972
+        y: 2601
+        width: 118
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4459a3d393ba83c40800000000000000
+      internalID: 5492328007907054916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_148
+      rect:
+        serializedVersion: 2
+        x: 3117
+        y: 2601
+        width: 127
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb3e364f2c83a970800000000000000
+      internalID: 8765003434462952378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_149
+      rect:
+        serializedVersion: 2
+        x: 3272
+        y: 2600
+        width: 124
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a39f993feb08d6f90800000000000000
+      internalID: -6958764291598452422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_150
+      rect:
+        serializedVersion: 2
+        x: 3484
+        y: 2499
+        width: 368
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 891a4e29387ca9bc0800000000000000
+      internalID: -3775485969677639272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_151
+      rect:
+        serializedVersion: 2
+        x: 3871
+        y: 2517
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ccdd04ac353574f0800000000000000
+      internalID: -831700021613306687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_152
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 2337
+        width: 343
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a044a12e37a22e5a0800000000000000
+      internalID: -6493581035511856118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_153
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 2337
+        width: 343
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d2497447fcfd960800000000000000
+      internalID: 7629044392112958724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_154
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 2325
+        width: 367
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44ffcd6c522154840800000000000000
+      internalID: 5207588497583308612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_155
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 2320
+        width: 351
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62cc7b1d7c3679980800000000000000
+      internalID: -8532241259161990106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_156
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2431
+        width: 121
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 438ea5dac980da810800000000000000
+      internalID: 1778086896897550388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_157
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 2431
+        width: 136
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9788c45b51cc27b80800000000000000
+      internalID: -8398425961484482439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_158
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 2408
+        width: 122
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c0a29482a3d74f10800000000000000
+      internalID: 2254002833484587202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_159
+      rect:
+        serializedVersion: 2
+        x: 2403
+        y: 2431
+        width: 126
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19c24d21bd76e220800000000000000
+      internalID: 2514835641855035674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_160
+      rect:
+        serializedVersion: 2
+        x: 2563
+        y: 2431
+        width: 126
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7eb1ec734b014860800000000000000
+      internalID: 7512298037916581499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_161
+      rect:
+        serializedVersion: 2
+        x: 2717
+        y: 2430
+        width: 124
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe88bdf5546b72ed0800000000000000
+      internalID: -2438780264120612625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_162
+      rect:
+        serializedVersion: 2
+        x: 2864
+        y: 2422
+        width: 160
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f515597bc77a6b50800000000000000
+      internalID: 6587209120780457460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_163
+      rect:
+        serializedVersion: 2
+        x: 3514
+        y: 2395
+        width: 135
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 318d6cd94f2faf0f0800000000000000
+      internalID: -1082285627996186605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_164
+      rect:
+        serializedVersion: 2
+        x: 3721
+        y: 2398
+        width: 135
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c563be588a248480800000000000000
+      internalID: -8897940198584523328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_165
+      rect:
+        serializedVersion: 2
+        x: 3912
+        y: 2412
+        width: 136
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a6bd76887b731cc0800000000000000
+      internalID: -3741511107832072541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_166
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 2113
+        width: 213
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae78d2bcc7d8541c0800000000000000
+      internalID: -4520051083872204822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_167
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 1911
+        width: 513
+        height: 493
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b14770785aaa4a0800000000000000
+      internalID: -6581265906084340844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_168
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 2284
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae12b5d4af42e2240800000000000000
+      internalID: 4768789712890175978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_169
+      rect:
+        serializedVersion: 2
+        x: 2784
+        y: 1891
+        width: 513
+        height: 507
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d770b694ecdd9f4f0800000000000000
+      internalID: -794359981189429379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_170
+      rect:
+        serializedVersion: 2
+        x: 3467
+        y: 2295
+        width: 79
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14777ce1ca46b4760800000000000000
+      internalID: 7443153499573417793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_171
+      rect:
+        serializedVersion: 2
+        x: 3550
+        y: 2283
+        width: 116
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 045a2a5d4c0d6e250800000000000000
+      internalID: 5973691499569915200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_172
+      rect:
+        serializedVersion: 2
+        x: 3675
+        y: 2298
+        width: 79
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a84c2855693256240800000000000000
+      internalID: 4784269307737719946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_173
+      rect:
+        serializedVersion: 2
+        x: 3758
+        y: 2285
+        width: 115
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3669ec70b2a48e790800000000000000
+      internalID: -7500663630710532509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_174
+      rect:
+        serializedVersion: 2
+        x: 3915
+        y: 2301
+        width: 137
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55cc66f1a653bb540800000000000000
+      internalID: 5024668539171556437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_175
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 2119
+        width: 375
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bee0e5d38c3f77b0800000000000000
+      internalID: -5224390505799815502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_176
+      rect:
+        serializedVersion: 2
+        x: 2711
+        y: 2255
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febb1217f84caec10800000000000000
+      internalID: 2083693897969679343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_177
+      rect:
+        serializedVersion: 2
+        x: 3457
+        y: 2041
+        width: 169
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f70d82d62463040800000000000000
+      internalID: 4626958703773384479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_178
+      rect:
+        serializedVersion: 2
+        x: 3644
+        y: 2041
+        width: 169
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33f463bec311201e0800000000000000
+      internalID: -2233203511880429773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_179
+      rect:
+        serializedVersion: 2
+        x: 3944
+        y: 2132
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6507e521bb111af0800000000000000
+      internalID: -427530041964427925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_180
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2046
+        width: 646
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56fa9bd8481a7b360800000000000000
+      internalID: 7185389321178427237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_181
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 2046
+        width: 646
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0523483da5e6dbd70800000000000000
+      internalID: 9060519361714074192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_182
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 2227
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1442bf1e1099c23b0800000000000000
+      internalID: -5535881608579832767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_183
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 2218
+        width: 32
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 660d17279e3cdda00800000000000000
+      internalID: 782997317647192166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_184
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 2187
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11ba5029989d3abb0800000000000000
+      internalID: -4925854382529598703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_185
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 2130
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69a9776094b05e970800000000000000
+      internalID: 8783439056525040278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_186
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 2099
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e28d93ace207d91f0800000000000000
+      internalID: -1036548992961750994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_187
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 1909
+        width: 375
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d28a139afdbaaf770800000000000000
+      internalID: 8645411411795748909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_188
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 1887
+        width: 213
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a9052b62679c1c90800000000000000
+      internalID: -7197711655484716638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_189
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 2063
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc527378f88ed2c0800000000000000
+      internalID: -4404932784851624741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_190
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 2032
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cd36a3585c40f1e0800000000000000
+      internalID: -2166147478520971837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_191
+      rect:
+        serializedVersion: 2
+        x: 2711
+        y: 2008
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3e8219da19505a0800000000000000
+      internalID: -6555673507917143056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_192
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1849
+        width: 519
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f5afa562127b80c0800000000000000
+      internalID: -4572435573323618832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_193
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1849
+        width: 520
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b07fef87c94d3ad0800000000000000
+      internalID: -2720937478399758160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_194
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 1979
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78bfcadf882362d50800000000000000
+      internalID: 6712107858595216263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_195
+      rect:
+        serializedVersion: 2
+        x: 3430
+        y: 1731
+        width: 513
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d79daf944da9e57e0800000000000000
+      internalID: -1774810966572476035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_196
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 1903
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd22edc162fa31e0800000000000000
+      internalID: -2217193364646646286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_197
+      rect:
+        serializedVersion: 2
+        x: 2175
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67ae93d9e9e5cfef0800000000000000
+      internalID: -73079458609108362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_198
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd4d71d9889f0b670800000000000000
+      internalID: 8552610057523025117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_199
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e6d849f4dbf573e0800000000000000
+      internalID: -2056460762690824476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_200
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b8015355f6ba6890800000000000000
+      internalID: -7463952267632113483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_201
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc745598587594f0800000000000000
+      internalID: -822619035067450128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_202
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fae54c401154f850800000000000000
+      internalID: 6409837300096035568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_203
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feb0485bd7b74fa70800000000000000
+      internalID: 8859842146791066607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_204
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c9f2b7d4343043a0800000000000000
+      internalID: -6683284445456041528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_205
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c382f54d1791a1960800000000000000
+      internalID: 7573393700061915196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_206
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b45d5ca29ad860ba0800000000000000
+      internalID: -6123050885657012917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_207
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef2fc3d395af10a0800000000000000
+      internalID: -6908621249030705182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_208
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f7ca812e14b5c20800000000000000
+      internalID: 3196220799881871160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_209
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae61288391aafc3f0800000000000000
+      internalID: -878296377015003414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_210
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d0f41c9cf5a53390800000000000000
+      internalID: -7839177071999520554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_211
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea91d05716ac0ba0800000000000000
+      internalID: -6121335174432974112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_212
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6bb16c4ced7bafe0800000000000000
+      internalID: -1176708423780025490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_213
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 530feef0223633bf0800000000000000
+      internalID: -345823748430041035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_214
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7daa36568c78a5b00800000000000000
+      internalID: 818115577085405911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_215
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb2e60e04fdbe4e0800000000000000
+      internalID: -1951220543798760476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_216
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6316842e345c240800000000000000
+      internalID: 4811326416071243463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_217
+      rect:
+        serializedVersion: 2
+        x: 2335
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b8de3d0f6d2d5d40800000000000000
+      internalID: 5574661868741384368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_218
+      rect:
+        serializedVersion: 2
+        x: 2343
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f3baad68b66504b0800000000000000
+      internalID: -5474856829699050508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_219
+      rect:
+        serializedVersion: 2
+        x: 2351
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd60483c1e295d00800000000000000
+      internalID: 961850694158020083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_220
+      rect:
+        serializedVersion: 2
+        x: 2359
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec62b4be7645d1f0800000000000000
+      internalID: -1020832230518133521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_221
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c077b02c22798550800000000000000
+      internalID: 6163583098886254786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_222
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79435048ae9debb80800000000000000
+      internalID: -8377018655602035561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_223
+      rect:
+        serializedVersion: 2
+        x: 2383
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 696fb276025c469a0800000000000000
+      internalID: -6240646440668105066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_224
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 050df24d916ca1850800000000000000
+      internalID: 6348604438968520784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_225
+      rect:
+        serializedVersion: 2
+        x: 2399
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a687342d2fc548ab0800000000000000
+      internalID: -5006774687749670806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_226
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c076a45a5e9e2a0800000000000000
+      internalID: -6707577671911011239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_227
+      rect:
+        serializedVersion: 2
+        x: 2415
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c331d14eb835cabd0800000000000000
+      internalID: -2617625423116430532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_228
+      rect:
+        serializedVersion: 2
+        x: 2423
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd49b4b04bd1c8a0800000000000000
+      internalID: -6286502533876068870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_229
+      rect:
+        serializedVersion: 2
+        x: 2431
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219008103818b5c90800000000000000
+      internalID: -7180002781246256878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_230
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713a9eebed4de4170800000000000000
+      internalID: 8164697227620098839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_231
+      rect:
+        serializedVersion: 2
+        x: 2447
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 765c1a1336c617260800000000000000
+      internalID: 7093570061375489383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_232
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401394b6ea3eb6670800000000000000
+      internalID: 8533164257247310084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_233
+      rect:
+        serializedVersion: 2
+        x: 2463
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3c6f9826085f46e0800000000000000
+      internalID: -1851164138351399874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_234
+      rect:
+        serializedVersion: 2
+        x: 2471
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 230f07701f2335910800000000000000
+      internalID: 1824858284808532018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_235
+      rect:
+        serializedVersion: 2
+        x: 2479
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bf9646c7016e6110800000000000000
+      internalID: 1256048032102129585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_236
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9cbf1a51e81d23d0800000000000000
+      internalID: -3229898001596040035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_237
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f40046f9bf26eb80800000000000000
+      internalID: -8365946782047271689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_238
+      rect:
+        serializedVersion: 2
+        x: 2503
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a27f0bba57ef491a0800000000000000
+      internalID: -6803533355704846550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_239
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbfb98bb5d36e4a60800000000000000
+      internalID: 7660169785829343163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_240
+      rect:
+        serializedVersion: 2
+        x: 2519
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 549b33f3c3b934ea0800000000000000
+      internalID: -5889693204609779387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_241
+      rect:
+        serializedVersion: 2
+        x: 2527
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa003facffc867e0800000000000000
+      internalID: -1771937769192420700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_242
+      rect:
+        serializedVersion: 2
+        x: 2535
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 529199e235d9e64d0800000000000000
+      internalID: -3139398909641025243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_243
+      rect:
+        serializedVersion: 2
+        x: 2543
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3afe29740c13990800000000000000
+      internalID: -7407928498407365649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_244
+      rect:
+        serializedVersion: 2
+        x: 2551
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e993e19134dd74eb0800000000000000
+      internalID: -4735573202902828642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_245
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6802b830e501e4900800000000000000
+      internalID: 670491390497202310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_246
+      rect:
+        serializedVersion: 2
+        x: 2567
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca78ad452b197d830800000000000000
+      internalID: 4095902581230569388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_247
+      rect:
+        serializedVersion: 2
+        x: 2575
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a5debf646b49e5d0800000000000000
+      internalID: -3032809979313728096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_248
+      rect:
+        serializedVersion: 2
+        x: 2583
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c986b44bcdb1a3c0800000000000000
+      internalID: -4349987084334364217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_249
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0514b07f927a9bd0800000000000000
+      internalID: -2622657803873676021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_250
+      rect:
+        serializedVersion: 2
+        x: 2599
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daf13c6ab652c4970800000000000000
+      internalID: 8740402121108823981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_251
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e83666916510f220800000000000000
+      internalID: 2517535700579399905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_252
+      rect:
+        serializedVersion: 2
+        x: 2615
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20dfad12a5b0aa650800000000000000
+      internalID: 6244816315045575938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_253
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e4c1091e67846470800000000000000
+      internalID: 8386977313006404832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_254
+      rect:
+        serializedVersion: 2
+        x: 2631
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a5f19b9b16e492b0800000000000000
+      internalID: -5578581032156662363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_255
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b384544b9f515ce0800000000000000
+      internalID: -1418247287174036558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_256
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1bf12341c1aba650800000000000000
+      internalID: 6245263159706385180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_257
+      rect:
+        serializedVersion: 2
+        x: 2655
+        y: 1903
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f76ab474e37f3f140800000000000000
+      internalID: 4752413878662178431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_258
+      rect:
+        serializedVersion: 2
+        x: 2663
+        y: 1895
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057192fd252c2c150800000000000000
+      internalID: 5891484923741149008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_259
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 1895
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec17b6b4ae1804950800000000000000
+      internalID: 6431283111172731342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_260
+      rect:
+        serializedVersion: 2
+        x: 2175
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64727c87b1612aef0800000000000000
+      internalID: -98491934602483898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_261
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf27949763b1aa80800000000000000
+      internalID: -8457281367769141323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_262
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d24b95a7ecf80ffc0800000000000000
+      internalID: -3463109996469177299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_263
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f34e069fe40a54c80800000000000000
+      internalID: -8339082873954835393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_264
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16017cc04eeca7aa0800000000000000
+      internalID: -6162385661240864671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_265
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f7a3affdcc725200800000000000000
+      internalID: 167333360365185008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_266
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e09ea49e847144960800000000000000
+      internalID: 7585213274317842702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_267
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0de7bc2f188c1c10800000000000000
+      internalID: 2025643599885495567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_268
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edf2b60f2d13db1b0800000000000000
+      internalID: -5639296376351543330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_269
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d15a2a8f86869750800000000000000
+      internalID: 6311379878862803409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_270
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c423b7334b43f780800000000000000
+      internalID: -8650487707179211575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_271
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb703c3369f67390800000000000000
+      internalID: -7820789498275398730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_272
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d98c32a1703fe8c0800000000000000
+      internalID: -3967899482078803498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_273
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7eb151158c81e2e0800000000000000
+      internalID: -2098241448228831617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_274
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4db76ad5439ab8440800000000000000
+      internalID: 4939227458716466132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_275
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a64a86dd6ab59080800000000000000
+      internalID: -9181227284411300189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_276
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b8ec024592242f60800000000000000
+      internalID: 8008564061825198260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_277
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8060d03a62071b20800000000000000
+      internalID: 3104953123203997838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_278
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d2889196db5decf0800000000000000
+      internalID: -221419829547466031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_279
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ef823fad91aa3430800000000000000
+      internalID: 3763498137242734563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_280
+      rect:
+        serializedVersion: 2
+        x: 2335
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c299dac53028bda50800000000000000
+      internalID: 6546969434264541484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_281
+      rect:
+        serializedVersion: 2
+        x: 2343
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cefdecf97711fa700800000000000000
+      internalID: 553680484669775852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_282
+      rect:
+        serializedVersion: 2
+        x: 2351
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e43d4eab7bb01db00800000000000000
+      internalID: 851474688292213582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_283
+      rect:
+        serializedVersion: 2
+        x: 2359
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d784169fc3452a700800000000000000
+      internalID: 550094725351295101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_284
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026859c720fe2cb20800000000000000
+      internalID: 3153345483071915552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_285
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58a9c51b88b7d9e10800000000000000
+      internalID: 2206055219502815877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_286
+      rect:
+        serializedVersion: 2
+        x: 2383
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84f103a0f404ee840800000000000000
+      internalID: 5255208523405467464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_287
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61788cdc9fe4c92b0800000000000000
+      internalID: -5576495403785222378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_288
+      rect:
+        serializedVersion: 2
+        x: 2399
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23b531fd4942bbba0800000000000000
+      internalID: -6072219450762634446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_289
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a5fa55a341b7a5d0800000000000000
+      internalID: -3051275318425094752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_290
+      rect:
+        serializedVersion: 2
+        x: 2415
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e99b61aed7ae89c0800000000000000
+      internalID: -3923013650760361497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_291
+      rect:
+        serializedVersion: 2
+        x: 2423
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff1c3e9e53c5b1ff0800000000000000
+      internalID: -64356383039700481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_292
+      rect:
+        serializedVersion: 2
+        x: 2431
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08fdb32f7899b3990800000000000000
+      internalID: -7405156353117003904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_293
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb0d7266df88c1460800000000000000
+      internalID: 7213791325062680764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_294
+      rect:
+        serializedVersion: 2
+        x: 2447
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dbb40b783d860910800000000000000
+      internalID: 1803283974530055124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_295
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e58d9db2cae0d30800000000000000
+      internalID: 4399643190325960254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_296
+      rect:
+        serializedVersion: 2
+        x: 2463
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92cf8cb88e2ef8500800000000000000
+      internalID: 400788380264758313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_297
+      rect:
+        serializedVersion: 2
+        x: 2471
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac90aaeff9cde34d0800000000000000
+      internalID: -3152840109382301238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_298
+      rect:
+        serializedVersion: 2
+        x: 2479
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24030c923e7c28600800000000000000
+      internalID: 469157089671917634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_299
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f8a82026031c1d0800000000000000
+      internalID: -3332329051769893095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_300
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b06c8c4b42ef8bb40800000000000000
+      internalID: 5456390382164690443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_301
+      rect:
+        serializedVersion: 2
+        x: 2503
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56b20333845f6c490800000000000000
+      internalID: -7726218420262261915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_302
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0512ca72124f36190800000000000000
+      internalID: -7970258492278955696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_303
+      rect:
+        serializedVersion: 2
+        x: 2519
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81b19de210515ecf0800000000000000
+      internalID: -223749511659840744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_304
+      rect:
+        serializedVersion: 2
+        x: 2527
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf1931cd2bcd0c1a0800000000000000
+      internalID: -6791185577320148485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_305
+      rect:
+        serializedVersion: 2
+        x: 2535
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32aef6a8f53c607d0800000000000000
+      internalID: -2952457690582881757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_306
+      rect:
+        serializedVersion: 2
+        x: 2543
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9a3697a2976b0760800000000000000
+      internalID: 7425142290224921243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_307
+      rect:
+        serializedVersion: 2
+        x: 2551
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02bbe6086fc12a50800000000000000
+      internalID: 6494700183344624141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_308
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a9729a16a5db74e0800000000000000
+      internalID: -1982756301539477079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_309
+      rect:
+        serializedVersion: 2
+        x: 2567
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e3819e3edc2c24a0800000000000000
+      internalID: -6616864419470015520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_310
+      rect:
+        serializedVersion: 2
+        x: 2575
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 914f658f82d3681a0800000000000000
+      internalID: -6807686540549491687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_311
+      rect:
+        serializedVersion: 2
+        x: 2583
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba9e658b7bd433670800000000000000
+      internalID: 8517236771754797483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_312
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3364572b8fc9f7670800000000000000
+      internalID: 8538716010477602355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_313
+      rect:
+        serializedVersion: 2
+        x: 2599
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43cee88449f3813d0800000000000000
+      internalID: -3235766426160665548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_314
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ed7f4731e2d4bf90800000000000000
+      internalID: -6938689261133660697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_315
+      rect:
+        serializedVersion: 2
+        x: 2615
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 547d4caf265ae7f40800000000000000
+      internalID: 5728197620594431813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_316
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ad97fcaea1b17ec0800000000000000
+      internalID: -3570877665743757915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_317
+      rect:
+        serializedVersion: 2
+        x: 2631
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033e6e0da89b80410800000000000000
+      internalID: 1443607686433661744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_318
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 697fe4285cdb0d020800000000000000
+      internalID: 2364598460361930646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_319
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86f46304a92b7f320800000000000000
+      internalID: 2591736486147018600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_320
+      rect:
+        serializedVersion: 2
+        x: 2655
+        y: 1895
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f0047907801c3390800000000000000
+      internalID: -7837371079366278920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_321
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1639
+        width: 513
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2089142c4ba384bc0800000000000000
+      internalID: -3798721737659410430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_322
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1639
+        width: 513
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 699b6bd9d8bb18d30800000000000000
+      internalID: 4432029725220059542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_323
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1654
+        width: 513
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9871431013b0f840800000000000000
+      internalID: 5255897646765275290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_324
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1654
+        width: 513
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd9bd2be62c0bde0800000000000000
+      internalID: -1319340910116627015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_325
+      rect:
+        serializedVersion: 2
+        x: 2419
+        y: 1709
+        width: 313
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6537b5fe52814f850800000000000000
+      internalID: 6409774720863662934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_326
+      rect:
+        serializedVersion: 2
+        x: 2743
+        y: 1709
+        width: 312
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dda16aa16c028d70800000000000000
+      internalID: 9043804615323266519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_327
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 1709
+        width: 312
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbf0089149132dc50800000000000000
+      internalID: 6688462908751351739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_328
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1427
+        width: 513
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b3ce547c8d5ff2a0800000000000000
+      internalID: -6701534862674836554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_329
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1428
+        width: 513
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ffca7c9b13695f0800000000000000
+      internalID: -750357613921894543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_330
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1455
+        width: 513
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e3963f68e7a870e0800000000000000
+      internalID: -2271881395268316191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_331
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1451
+        width: 513
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46f234521194621c0800000000000000
+      internalID: -4528852037286023324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_332
+      rect:
+        serializedVersion: 2
+        x: 2399
+        y: 1430
+        width: 513
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2d5d30bbad38e2c0800000000000000
+      internalID: -4402200828149146321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_333
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 1427
+        width: 513
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e72924a0f19fa60800000000000000
+      internalID: 7708226366148345377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_334
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1238
+        width: 402
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afc35b88a16891d20800000000000000
+      internalID: 3249776054645374202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_335
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1238
+        width: 403
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f71a4f730597b5600800000000000000
+      internalID: 458093172551360895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_336
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1235
+        width: 402
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f5165d35fddda5c0800000000000000
+      internalID: -4202458831901026823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_337
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1238
+        width: 407
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b784cdb96ae7d6000800000000000000
+      internalID: 30820026506037371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_338
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 666
+        width: 363
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6800386539e716560800000000000000
+      internalID: 7305259241848373382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_339
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 666
+        width: 361
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a33d9aef65e17940800000000000000
+      internalID: 5292263305977344930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_340
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 664
+        width: 361
+        height: 515
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ab63019cc0794340800000000000000
+      internalID: 4848530497749609380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_341
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 666
+        width: 360
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 566f6ea398f55b7d0800000000000000
+      internalID: -2903309341767043483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_342
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 666
+        width: 360
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c51ba32a4327a40800000000000000
+      internalID: 5364407977525730335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_343
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 666
+        width: 361
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d68ff0bd026867d0800000000000000
+      internalID: -2924980147033504039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_344
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 666
+        width: 360
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bd1dbcf3c4a33770800000000000000
+      internalID: 8589390075991498163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_345
+      rect:
+        serializedVersion: 2
+        x: 2814
+        y: 666
+        width: 360
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b83abdf19bdb653c0800000000000000
+      internalID: -4371097785515400309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_346
+      rect:
+        serializedVersion: 2
+        x: 3215
+        y: 666
+        width: 363
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b06b2d77e8de400800000000000000
+      internalID: 355096590919535373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_347
+      rect:
+        serializedVersion: 2
+        x: 3597
+        y: 666
+        width: 361
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f40f65dc6397817c0800000000000000
+      internalID: -4100394184440614833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_358
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 115
+        width: 360
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 810aa2b8e53481050800000000000000
+      internalID: 5771436995816103960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_359
+      rect:
+        serializedVersion: 2
+        x: 2835
+        y: 115
+        width: 365
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26cb6d828648821b0800000000000000
+      internalID: -5681145347031253918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_360
+      rect:
+        serializedVersion: 2
+        x: 3215
+        y: 115
+        width: 363
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 841a8b2957fbdda80800000000000000
+      internalID: -8440379614928789176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_361
+      rect:
+        serializedVersion: 2
+        x: 3597
+        y: 115
+        width: 361
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64233b7ea7a69c8a0800000000000000
+      internalID: -6284374728912981434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_General_2_348
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 520
+        width: 1064
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 189ec05dcf2c0b140800000000000000
+      internalID: 4733497599528331649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 94dbf334a42f0d84e9a0cab1f2cc58f7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Atlas_General_2_276: 8008564061825198260
+      Atlas_General_2_153: 7629044392112958724
+      Atlas_General_2_28: -6522143279797053192
+      Atlas_General_2_207: -6908621249030705182
+      Atlas_General_2_297: -3152840109382301238
+      Atlas_General_2_195: -1774810966572476035
+      Atlas_General_2_263: -8339082873954835393
+      Atlas_General_2_93: 2419372432475999772
+      Atlas_General_2_244: -4735573202902828642
+      Atlas_General_2_325: 6409774720863662934
+      Atlas_General_2_246: 4095902581230569388
+      Atlas_General_2_91: -445073173076606141
+      Atlas_General_2_115: -4127403347343979945
+      Atlas_General_2_162: 6587209120780457460
+      Atlas_General_2_237: -8365946782047271689
+      Atlas_General_2_269: 6311379878862803409
+      Atlas_General_2_152: -6493581035511856118
+      Atlas_General_2_292: -7405156353117003904
+      Atlas_General_2_165: -3741511107832072541
+      Atlas_General_2_234: 1824858284808532018
+      Atlas_General_2_4: -6577323274328499869
+      Atlas_General_2_17: -5433224620153912244
+      Atlas_General_2_331: -4528852037286023324
+      Atlas_General_2_141: -4025046823598860799
+      Atlas_General_2_38: -14031419824070038
+      Atlas_General_2_88: 3125054339068384674
+      Atlas_General_2_189: -4404932784851624741
+      Atlas_General_2_264: -6162385661240864671
+      Atlas_General_2_103: -8973154506865632019
+      Atlas_General_2_183: 782997317647192166
+      Atlas_General_2_245: 670491390497202310
+      Atlas_General_2_261: -8457281367769141323
+      Atlas_General_2_62: -2443143670374020005
+      Atlas_General_2_29: -8293319356895797003
+      Atlas_General_2_54: 1200418364254159752
+      Atlas_General_2_109: 2907677904119887528
+      Atlas_General_2_86: -1618517855394452099
+      Atlas_General_2_175: -5224390505799815502
+      Atlas_General_2_231: 7093570061375489383
+      Atlas_General_2_361: -6284374728912981434
+      Atlas_General_2_191: -6555673507917143056
+      Atlas_General_2_148: 8765003434462952378
+      Atlas_General_2_42: -7707527881809237304
+      Atlas_General_2_102: 6070871233257808500
+      Atlas_General_2_55: 8613035761085287386
+      Atlas_General_2_137: -1583968496763107497
+      Atlas_General_2_227: -2617625423116430532
+      Atlas_General_2_186: -1036548992961750994
+      Atlas_General_2_16: 8439408429919025369
+      Atlas_General_2_72: 7482011145576675747
+      Atlas_General_2_138: 4324734968755253257
+      Atlas_General_2_273: -2098241448228831617
+      Atlas_General_2_5: 2997877185454272783
+      Atlas_General_2_338: 7305259241848373382
+      Atlas_General_2_125: -5778093110730733665
+      Atlas_General_2_134: -2394556620762507926
+      Atlas_General_2_293: 7213791325062680764
+      Atlas_General_2_182: -5535881608579832767
+      Atlas_General_2_330: -2271881395268316191
+      Atlas_General_2_224: 6348604438968520784
+      Atlas_General_2_242: -3139398909641025243
+      Atlas_General_2_345: -4371097785515400309
+      Atlas_General_2_304: -6791185577320148485
+      Atlas_General_2_78: 1475984001915194248
+      Atlas_General_2_111: 8487787176200891600
+      Atlas_General_2_57: 6949365869198391567
+      Atlas_General_2_306: 7425142290224921243
+      Atlas_General_2_289: -3051275318425094752
+      Atlas_General_2_253: 8386977313006404832
+      Atlas_General_2_301: -7726218420262261915
+      Atlas_General_2_208: 3196220799881871160
+      Atlas_General_2_256: 6245263159706385180
+      Atlas_General_2_44: 3477158220276902066
+      Atlas_General_2_337: 30820026506037371
+      Atlas_General_2_219: 961850694158020083
+      Atlas_General_2_283: 550094725351295101
+      Atlas_General_2_43: -1367726545301604327
+      Atlas_General_2_260: -98491934602483898
+      Atlas_General_2_321: -3798721737659410430
+      Atlas_General_2_30: 7242030925158694266
+      Atlas_General_2_316: -3570877665743757915
+      Atlas_General_2_23: -7389657567287428113
+      Atlas_General_2_94: -5358604152954094192
+      Atlas_General_2_79: -4515967652531298321
+      Atlas_General_2_104: 1149180089740049914
+      Atlas_General_2_64: 5623723244750684976
+      Atlas_General_2_80: 4413698721648263730
+      Atlas_General_2_76: 4615246423362262881
+      Atlas_General_2_274: 4939227458716466132
+      Atlas_General_2_139: -7127677061633773089
+      Atlas_General_2_226: -6707577671911011239
+      Atlas_General_2_166: -4520051083872204822
+      Atlas_General_2_218: -5474856829699050508
+      Atlas_General_2_211: -6121335174432974112
+      Atlas_General_2_92: -136661577526638620
+      Atlas_General_2_279: 3763498137242734563
+      Atlas_General_2_15: -8411194520460800723
+      Atlas_General_2_126: -1435255568859105470
+      Atlas_General_2_172: 4784269307737719946
+      Atlas_General_2_318: 2364598460361930646
+      Atlas_General_2_3: -8476193909453671556
+      Atlas_General_2_303: -223749511659840744
+      Atlas_General_2_312: 8538716010477602355
+      Atlas_General_2_302: -7970258492278955696
+      Atlas_General_2_347: -4100394184440614833
+      Atlas_General_2_222: -8377018655602035561
+      Atlas_General_2_205: 7573393700061915196
+      Atlas_General_2_167: -6581265906084340844
+      Atlas_General_2_185: 8783439056525040278
+      Atlas_General_2_41: -5036145519193504313
+      Atlas_General_2_114: -6842891726159325191
+      Atlas_General_2_155: -8532241259161990106
+      Atlas_General_2_296: 400788380264758313
+      Atlas_General_2_118: 5643426290444993605
+      Atlas_General_2_348: 4733497599528331649
+      Atlas_General_2_169: -794359981189429379
+      Atlas_General_2_241: -1771937769192420700
+      Atlas_General_2_277: 3104953123203997838
+      Atlas_General_2_199: -2056460762690824476
+      Atlas_General_2_217: 5574661868741384368
+      Atlas_General_2_236: -3229898001596040035
+      Atlas_General_2_262: -3463109996469177299
+      Atlas_General_2_322: 4432029725220059542
+      Atlas_General_2_280: 6546969434264541484
+      Atlas_General_2_11: 7802639416955252484
+      Atlas_General_2_154: 5207588497583308612
+      Atlas_General_2_71: 807628325708721447
+      Atlas_General_2_271: -7820789498275398730
+      Atlas_General_2_99: 79971368854660223
+      Atlas_General_2_265: 167333360365185008
+      Atlas_General_2_132: 5373245899898190309
+      Atlas_General_2_27: 2386486085854836066
+      Atlas_General_2_107: -7266752530988005146
+      Atlas_General_2_209: -878296377015003414
+      Atlas_General_2_332: -4402200828149146321
+      Atlas_General_2_123: 4454321909278313082
+      Atlas_General_2_284: 3153345483071915552
+      Atlas_General_2_159: 2514835641855035674
+      Atlas_General_2_0: 8266130326549330754
+      Atlas_General_2_149: -6958764291598452422
+      Atlas_General_2_178: -2233203511880429773
+      Atlas_General_2_308: -1982756301539477079
+      Atlas_General_2_122: 7338875641457751967
+      Atlas_General_2_250: 8740402121108823981
+      Atlas_General_2_13: -8238684117881998492
+      Atlas_General_2_110: -5612446642781235699
+      Atlas_General_2_282: 851474688292213582
+      Atlas_General_2_24: -207478831942048736
+      Atlas_General_2_113: 1886872491064948080
+      Atlas_General_2_258: 5891484923741149008
+      Atlas_General_2_10: -153721811302113262
+      Atlas_General_2_120: 3673372277787187760
+      Atlas_General_2_176: 2083693897969679343
+      Atlas_General_2_6: 1388024973608793866
+      Atlas_General_2_259: 6431283111172731342
+      Atlas_General_2_251: 2517535700579399905
+      Atlas_General_2_8: 176328159607007027
+      Atlas_General_2_286: 5255208523405467464
+      Atlas_General_2_63: 1163485492771934937
+      Atlas_General_2_202: 6409837300096035568
+      Atlas_General_2_320: -7837371079366278920
+      Atlas_General_2_105: -6420394851976060898
+      Atlas_General_2_204: -6683284445456041528
+      Atlas_General_2_214: 818115577085405911
+      Atlas_General_2_228: -6286502533876068870
+      Atlas_General_2_193: -2720937478399758160
+      Atlas_General_2_133: 4925962348733230932
+      Atlas_General_2_116: -6409635123936904041
+      Atlas_General_2_158: 2254002833484587202
+      Atlas_General_2_216: 4811326416071243463
+      Atlas_General_2_248: -4349987084334364217
+      Atlas_General_2_203: 8859842146791066607
+      Atlas_General_2_130: -6637414663038570292
+      Atlas_General_2_98: 967374804941547182
+      Atlas_General_2_74: 7452493616750340183
+      Atlas_General_2_272: -3967899482078803498
+      Atlas_General_2_100: -6896318455393043260
+      Atlas_General_2_108: -8887513455324453132
+      Atlas_General_2_328: -6701534862674836554
+      Atlas_General_2_58: 743866349562727575
+      Atlas_General_2_235: 1256048032102129585
+      Atlas_General_2_278: -221419829547466031
+      Atlas_General_2_334: 3249776054645374202
+      Atlas_General_2_309: -6616864419470015520
+      Atlas_General_2_323: 5255897646765275290
+      Atlas_General_2_1: -4730640066159645115
+      Atlas_General_2_25: 4682516144117707301
+      Atlas_General_2_160: 7512298037916581499
+      Atlas_General_2_168: 4768789712890175978
+      Atlas_General_2_307: 6494700183344624141
+      Atlas_General_2_344: 8589390075991498163
+      Atlas_General_2_77: 958492478967393333
+      Atlas_General_2_291: -64356383039700481
+      Atlas_General_2_197: -73079458609108362
+      Atlas_General_2_163: -1082285627996186605
+      Atlas_General_2_339: 5292263305977344930
+      Atlas_General_2_75: 4903454875275252303
+      Atlas_General_2_300: 5456390382164690443
+      Atlas_General_2_39: 5312792620782930987
+      Atlas_General_2_151: -831700021613306687
+      Atlas_General_2_206: -6123050885657012917
+      Atlas_General_2_288: -6072219450762634446
+      Atlas_General_2_314: -6938689261133660697
+      Atlas_General_2_84: 4110158303463553551
+      Atlas_General_2_171: 5973691499569915200
+      Atlas_General_2_270: -8650487707179211575
+      Atlas_General_2_101: 6985658004462950328
+      Atlas_General_2_181: 9060519361714074192
+      Atlas_General_2_311: 8517236771754797483
+      Atlas_General_2_187: 8645411411795748909
+      Atlas_General_2_252: 6244816315045575938
+      Atlas_General_2_215: -1951220543798760476
+      Atlas_General_2_336: -4202458831901026823
+      Atlas_General_2_95: -4745565784472216270
+      Atlas_General_2_346: 355096590919535373
+      Atlas_General_2_221: 6163583098886254786
+      Atlas_General_2_233: -1851164138351399874
+      Atlas_General_2_147: 5492328007907054916
+      Atlas_General_2_359: -5681145347031253918
+      Atlas_General_2_324: -1319340910116627015
+      Atlas_General_2_89: -6925168436365433679
+      Atlas_General_2_360: -8440379614928789176
+      Atlas_General_2_315: 5728197620594431813
+      Atlas_General_2_90: 8613659105525276407
+      Atlas_General_2_294: 1803283974530055124
+      Atlas_General_2_333: 7708226366148345377
+      Atlas_General_2_161: -2438780264120612625
+      Atlas_General_2_281: 553680484669775852
+      Atlas_General_2_305: -2952457690582881757
+      Atlas_General_2_7: 1354943336647040385
+      Atlas_General_2_229: -7180002781246256878
+      Atlas_General_2_200: -7463952267632113483
+      Atlas_General_2_287: -5576495403785222378
+      Atlas_General_2_150: -3775485969677639272
+      Atlas_General_2_327: 6688462908751351739
+      Atlas_General_2_257: 4752413878662178431
+      Atlas_General_2_198: 8552610057523025117
+      Atlas_General_2_85: 8732332138500692848
+      Atlas_General_2_140: 6767283409467235074
+      Atlas_General_2_145: -320980052828974640
+      Atlas_General_2_317: 1443607686433661744
+      Atlas_General_2_335: 458093172551360895
+      Atlas_General_2_180: 7185389321178427237
+      Atlas_General_2_212: -1176708423780025490
+      Atlas_General_2_247: -3032809979313728096
+      Atlas_General_2_2: 143863651728449246
+      Atlas_General_2_61: 7170532442385691437
+      Atlas_General_2_213: -345823748430041035
+      Atlas_General_2_225: -5006774687749670806
+      Atlas_General_2_9: -5730560159238253104
+      Atlas_General_2_112: -2754749099525899620
+      Atlas_General_2_285: 2206055219502815877
+      Atlas_General_2_192: -4572435573323618832
+      Atlas_General_2_238: -6803533355704846550
+      Atlas_General_2_83: 38660098741313490
+      Atlas_General_2_121: -6103580407367933093
+      Atlas_General_2_232: 8533164257247310084
+      Atlas_General_2_156: 1778086896897550388
+      Atlas_General_2_82: -4041522490620651597
+      Atlas_General_2_329: -750357613921894543
+      Atlas_General_2_243: -7407928498407365649
+      Atlas_General_2_177: 4626958703773384479
+      Atlas_General_2_342: 5364407977525730335
+      Atlas_General_2_106: -8443554367011219377
+      Atlas_General_2_127: -122297447599422322
+      Atlas_General_2_299: -3332329051769893095
+      Atlas_General_2_26: -472302736472989528
+      Atlas_General_2_157: -8398425961484482439
+      Atlas_General_2_37: 8121419463837983263
+      Atlas_General_2_131: 5189257279079221601
+      Atlas_General_2_310: -6807686540549491687
+      Atlas_General_2_144: 1269632112596335034
+      Atlas_General_2_275: -9181227284411300189
+      Atlas_General_2_194: 6712107858595216263
+      Atlas_General_2_146: 8754896919880230833
+      Atlas_General_2_210: -7839177071999520554
+      Atlas_General_2_220: -1020832230518133521
+      Atlas_General_2_295: 4399643190325960254
+      Atlas_General_2_32: 2452158115677082163
+      Atlas_General_2_223: -6240646440668105066
+      Atlas_General_2_255: -1418247287174036558
+      Atlas_General_2_87: -3656343779177962467
+      Atlas_General_2_31: -6164541084781449735
+      Atlas_General_2_190: -2166147478520971837
+      Atlas_General_2_249: -2622657803873676021
+      Atlas_General_2_254: -5578581032156662363
+      Atlas_General_2_170: 7443153499573417793
+      Atlas_General_2_40: -186636096854475088
+      Atlas_General_2_124: -6911674112871898374
+      Atlas_General_2_142: 8564293146046127788
+      Atlas_General_2_184: -4925854382529598703
+      Atlas_General_2_117: -3330866626239583710
+      Atlas_General_2_179: -427530041964427925
+      Atlas_General_2_143: -5734859556696459113
+      Atlas_General_2_188: -7197711655484716638
+      Atlas_General_2_326: 9043804615323266519
+      Atlas_General_2_290: -3923013650760361497
+      Atlas_General_2_268: -5639296376351543330
+      Atlas_General_2_313: -3235766426160665548
+      Atlas_General_2_173: -7500663630710532509
+      Atlas_General_2_266: 7585213274317842702
+      Atlas_General_2_164: -8897940198584523328
+      Atlas_General_2_341: -2903309341767043483
+      Atlas_General_2_267: 2025643599885495567
+      Atlas_General_2_14: 9093579759000571229
+      Atlas_General_2_174: 5024668539171556437
+      Atlas_General_2_343: -2924980147033504039
+      Atlas_General_2_196: -2217193364646646286
+      Atlas_General_2_135: 6254122053416165952
+      Atlas_General_2_59: -4165622205475065118
+      Atlas_General_2_136: 1377723504641576678
+      Atlas_General_2_73: -3396575374102033381
+      Atlas_General_2_119: 3780122676861264796
+      Atlas_General_2_239: 7660169785829343163
+      Atlas_General_2_240: -5889693204609779387
+      Atlas_General_2_230: 8164697227620098839
+      Atlas_General_2_358: 5771436995816103960
+      Atlas_General_2_201: -822619035067450128
+      Atlas_General_2_319: 2591736486147018600
+      Atlas_General_2_298: 469157089671917634
+      Atlas_General_2_97: -1804346438242956675
+      Atlas_General_2_129: 9025414833561283745
+      Atlas_General_2_56: -1443131496429749115
+      Atlas_General_2_81: -6756423030706983394
+      Atlas_General_2_60: -6176755379970475737
+      Atlas_General_2_96: 2708964815237084092
+      Atlas_General_2_340: 4848530497749609380
+      Atlas_General_2_128: -5246544525512052456
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91a0ae56a029d30429e96a606ed1ee09, type: 3}
+  m_Name: Room Task System Settings
+  m_EditorClassIdentifier: 
+  taskCapacity: 3
+  taskFirePeriod: 5
+  taskInitTime: 3
+  inGameTasks:
+  - requiredSatisfaction: 5
+    requiredRoom: 0
+    taskType: 1
+    bubble: {fileID: 21300000, guid: 02690471099643d44b002faf90ed174b, type: 3}
+    fillerColor: {r: 0.5647059, g: 0.6, b: 0.7568628, a: 1}
+    requiredStamina: 3
+  - requiredSatisfaction: 5
+    requiredRoom: 0
+    taskType: 2
+    bubble: {fileID: 21300000, guid: 1ad13b8f39f6efa4599434550b033480, type: 3}
+    fillerColor: {r: 0.5647059, g: 0.6, b: 0.75686276, a: 1}
+    requiredStamina: 0
+  - requiredSatisfaction: 5
+    requiredRoom: 1
+    taskType: 5
+    bubble: {fileID: 21300000, guid: 4bb467dd4e1407c4ab2795cd945e8687, type: 3}
+    fillerColor: {r: 0.6156863, g: 0.9607844, b: 0.36078432, a: 1}
+    requiredStamina: 0
+  - requiredSatisfaction: 5
+    requiredRoom: 2
+    taskType: 7
+    bubble: {fileID: 21300000, guid: 4d06b6c0cc4642642839cc55901df1ad, type: 3}
+    fillerColor: {r: 1, g: 0.73333335, b: 0.32156864, a: 1}
+    requiredStamina: 0
+  - requiredSatisfaction: 5
+    requiredRoom: 2
+    taskType: 6
+    bubble: {fileID: 21300000, guid: 3f436d3e2c1b82241969542f110853a1, type: 3}
+    fillerColor: {r: 1, g: 0.73333335, b: 0.32156864, a: 1}
+    requiredStamina: 0
+  - requiredSatisfaction: 5
+    requiredRoom: 3
+    taskType: 4
+    bubble: {fileID: 21300000, guid: 84d8aec10cac6a0479b6db5e4630aadb, type: 3}
+    fillerColor: {r: 0.06808472, g: 0.7089995, b: 0.9622642, a: 1}
+    requiredStamina: 0
+  - requiredSatisfaction: 5
+    requiredRoom: 3
+    taskType: 3
+    bubble: {fileID: 21300000, guid: 4a32dddaf4c77b04cba2bb734484c0ab, type: 3}
+    fillerColor: {r: 0.06666667, g: 0.70980394, b: 0.9607843, a: 1}
+    requiredStamina: 0
+  - requiredSatisfaction: 5
+    requiredRoom: 4
+    taskType: 9
+    bubble: {fileID: 21300000, guid: f8c1e563749f7d84f9cfcd79438dca18, type: 3}
+    fillerColor: {r: 0.6986111, g: 0.1527234, b: 0.9811321, a: 1}
+    requiredStamina: 10
+  - requiredSatisfaction: 5
+    requiredRoom: 4
+    taskType: 8
+    bubble: {fileID: 21300000, guid: de6ec029667e21a4d94322c4c0c5c107, type: 3}
+    fillerColor: {r: 0.69803923, g: 0.15294118, b: 0.98039216, a: 1}
+    requiredStamina: 7.5
